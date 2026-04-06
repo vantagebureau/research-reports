@@ -50,4 +50,4 @@ Orders are placed on Fiverr — payment is protected, delivery is guaranteed.
 
 Vantage Bureau is a research practice focused on competitive intelligence and market analysis.
 
-Website: [vantagehq.github.io](https://vantagehq.github.io)
+Website: [vantagebureau.github.io](https://vantagebureau.github.io)
